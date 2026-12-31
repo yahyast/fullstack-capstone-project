@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Sony Wireless Headphones",
+    "description": "Over-ear Bluetooth headphones with noise cancelling, charging cable included. Works perfectly and holds a charge for about 20 hours.",
+    "category": "Electronics",
+    "condition": "Like New",
+    "age_years": 1,
+    "image": "/images/gift-1.svg",
+    "status": "Available",
+    "date_added": "2026-11-02"
+  },
+  {
+    "name": "Acoustic Guitar",
+    "description": "Full-size six-string acoustic guitar with a soft carrying case and a spare set of strings. Great for beginners and campfire sessions.",
+    "category": "Music",
+    "condition": "Good",
+    "age_years": 4,
+    "image": "/images/gift-2.svg",
+    "status": "Available",
+    "date_added": "2026-11-05"
+  },
+  {
+    "name": "Wooden Coffee Table",
+    "description": "Solid oak coffee table with a lower shelf. There are a few light surface scratches, but it is sturdy and easy to carry.",
+    "category": "Furniture",
+    "condition": "Good",
+    "age_years": 3,
+    "image": "/images/gift-3.svg",
+    "status": "Available",
+    "date_added": "2026-11-08"
+  },
+  {
+    "name": "Sci-Fi Book Collection",
+    "description": "A bundle of eight classic science-fiction paperbacks in readable condition. Authors include Isaac Asimov and Arthur C. Clarke.",
+    "category": "Books",
+    "condition": "Fair",
+    "age_years": 6,
+    "image": "/images/gift-4.svg",
+    "status": "Available",
+    "date_added": "2026-11-10"
+  },
+  {
+    "name": "Winter Parka Jacket",
+    "description": "Insulated navy parka, men's size medium. Warm enough for cold mornings and freshly cleaned before listing.",
+    "category": "Clothing",
+    "condition": "Like New",
+    "age_years": 1,
+    "image": "/images/gift-5.svg",
+    "status": "Available",
+    "date_added": "2026-11-12"
+  },
+  {
+    "name": "Stand Mixer",
+    "description": "Five-quart tilt-head stand mixer with whisk, dough hook and mixing bowl. Used a handful of times for weekend baking.",
+    "category": "Kitchen",
+    "condition": "Like New",
+    "age_years": 2,
+    "image": "/images/gift-6.svg",
+    "status": "Available",
+    "date_added": "2026-11-15"
+  },
+  {
+    "name": "Children's Building Blocks",
+    "description": "Large set of colourful interlocking building blocks in a storage tub. All pieces counted and cleaned.",
+    "category": "Toys",
+    "condition": "Good",
+    "age_years": 3,
+    "image": "/images/gift-7.svg",
+    "status": "Available",
+    "date_added": "2026-11-17"
+  },
+  {
+    "name": "Mountain Bike Helmet",
+    "description": "Adult medium cycling helmet with adjustable straps and removable visor. No crashes and the padding is in great shape.",
+    "category": "Sports",
+    "condition": "Like New",
+    "age_years": 2,
+    "image": "/images/gift-8.svg",
+    "status": "Available",
+    "date_added": "2026-11-19"
+  },
+  {
+    "name": "Table Lamp",
+    "description": "Brushed brass table lamp with a linen shade. Includes a warm LED bulb and fits nicely on a bedside table.",
+    "category": "Home Decor",
+    "condition": "Good",
+    "age_years": 4,
+    "image": "/images/gift-9.svg",
+    "status": "Available",
+    "date_added": "2026-11-21"
+  },
+  {
+    "name": "Digital Camera",
+    "description": "Compact 20-megapixel digital camera with strap, battery and USB charging cable. The lens is clean and all buttons work.",
+    "category": "Electronics",
+    "condition": "Good",
+    "age_years": 5,
+    "image": "/images/gift-10.svg",
+    "status": "Available",
+    "date_added": "2026-11-23"
+  },
+  {
+    "name": "Cast Iron Skillet",
+    "description": "Twelve-inch pre-seasoned cast iron skillet. Heavy-duty cookware that heats evenly and will last for decades.",
+    "category": "Kitchen",
+    "condition": "Good",
+    "age_years": 7,
+    "image": "/images/gift-11.svg",
+    "status": "Available",
+    "date_added": "2026-11-25"
+  },
+  {
+    "name": "Board Game Bundle",
+    "description": "Three family board games with all playing pieces and instructions: a strategy game, a trivia game and a word game.",
+    "category": "Toys",
+    "condition": "Good",
+    "age_years": 3,
+    "image": "/images/gift-12.svg",
+    "status": "Available",
+    "date_added": "2026-11-27"
+  },
+  {
+    "name": "Yoga Mat",
+    "description": "Extra-thick non-slip yoga mat in teal, with a carry strap. Wiped down and ready for a new home.",
+    "category": "Sports",
+    "condition": "Like New",
+    "age_years": 1,
+    "image": "/images/gift-13.svg",
+    "status": "Available",
+    "date_added": "2026-11-29"
+  },
+  {
+    "name": "Bookshelf",
+    "description": "Five-shelf bookcase in white wood finish, about 180 cm tall. Disassembles easily for transport.",
+    "category": "Furniture",
+    "condition": "Good",
+    "age_years": 4,
+    "image": "/images/gift-14.svg",
+    "status": "Available",
+    "date_added": "2026-12-01"
+  },
+  {
+    "name": "Smart Watch",
+    "description": "Fitness smart watch with heart-rate monitor and silicone band. Charger included; the screen has no scratches.",
+    "category": "Electronics",
+    "condition": "Like New",
+    "age_years": 1,
+    "image": "/images/gift-15.svg",
+    "status": "Available",
+    "date_added": "2026-12-03"
+  },
+  {
+    "name": "Cookbook Collection",
+    "description": "Four hardcover cookbooks covering vegetarian meals, bread baking, slow cooking and desserts. Clean copies with no notes.",
+    "category": "Books",
+    "condition": "Like New",
+    "age_years": 2,
+    "image": "/images/gift-16.svg",
+    "status": "Available",
+    "date_added": "2026-12-05"
+  }
+]

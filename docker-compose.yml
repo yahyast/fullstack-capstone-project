@@ -1,0 +1,34 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: giftlink-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  backend:
+    build: ./giftlink-backend
+    container_name: giftlink-backend
+    depends_on:
+      - mongo
+    environment:
+      MONGO_URL: mongodb://mongo:27017
+      DB_NAME: giftdb
+      JWT_SECRET: giftlink-development-secret
+      PORT: "3060"
+    ports:
+      - "3060:3060"
+
+  frontend:
+    build: ./giftwebsite
+    container_name: giftlink-frontend
+    depends_on:
+      - backend
+    environment:
+      PORT: "9000"
+    ports:
+      - "9000:9000"
+
+volumes:
+  mongo-data:

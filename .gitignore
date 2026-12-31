@@ -1,0 +1,5 @@
+node_modules/
+.env
+giftlink-frontend/dist/
+.DS_Store
+*.log

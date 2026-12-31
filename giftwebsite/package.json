@@ -1,0 +1,12 @@
+{
+  "name": "giftwebsite",
+  "version": "1.0.0",
+  "description": "Static server that hosts the deployed GiftLink React front-end",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
