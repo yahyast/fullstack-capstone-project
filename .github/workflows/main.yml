@@ -1,0 +1,70 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  lint_js:
+    name: Lint JavaScript
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install ESLint
+        run: npm install --no-save eslint@8.57.1
+
+      - name: Lint backend and service JavaScript files
+        run: |
+          npx eslint --no-eslintrc --env node,es2022 --parser-options ecmaVersion:2022 \
+            --rule 'no-unused-vars: error' \
+            --rule 'no-undef: error' \
+            --rule 'no-redeclare: error' \
+            giftlink-backend/app.js \
+            giftlink-backend/models/db.js \
+            giftlink-backend/routes/giftRoutes.js \
+            giftlink-backend/routes/searchRoutes.js \
+            giftlink-backend/routes/authRoutes.js \
+            giftlink-backend/util/import-mongo/importGifts.js \
+            sentiment/index.js \
+            giftwebsite/index.js
+
+      - name: Lint summary
+        run: echo "All JavaScript files passed ESLint with no errors."
+
+  client_build:
+    name: Build React Client
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: giftlink-frontend/package-lock.json
+
+      - name: Install client dependencies
+        working-directory: giftlink-frontend
+        run: npm ci
+
+      - name: Build React client
+        working-directory: giftlink-frontend
+        run: npm run build
+        env:
+          VITE_BACKEND_URL: http://localhost:3060
+
+      - name: Verify build output
+        working-directory: giftlink-frontend
+        run: ls -la dist && test -f dist/index.html && echo "Client build artifact verified."
