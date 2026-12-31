@@ -1,5 +1,6 @@
 node_modules/
 .env
 giftlink-frontend/dist/
+giftlink-frontend/dist-pages/
 .DS_Store
 *.log
