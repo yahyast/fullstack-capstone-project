@@ -1,0 +1,9 @@
+{
+  "name": "giftlink-import-mongo",
+  "version": "1.0.0",
+  "description": "Import the GiftLink seed data into MongoDB",
+  "main": "importGifts.js",
+  "scripts": {
+    "start": "node importGifts.js"
+  }
+}
